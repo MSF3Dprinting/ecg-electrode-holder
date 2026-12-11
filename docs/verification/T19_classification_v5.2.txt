@@ -1,0 +1,15 @@
+T19 record - ECG electrode holder v5.2 (release STLs, export 2026-11-23)
+Section walls below 1.6 mm found by check_stl --sections auto, classified by location. UMS slot lip = within 18.5 mm of
+the slot centre line and 4.7 mm of the back face of the socket block: the 45 deg flanks of the dovetail slot copied from
+the UMS V1 reference front part (MIT); their check is T18 (T18_ums_socket_identity_v5.2.txt).
+
+holder       15 findings at the UMS slot lips (thinnest 0.2 mm); other findings: 0
+socket_test  15 findings at the UMS slot lips (thinnest 0.2 mm); other findings: 0
+plate        30 findings at the UMS slot lips (thinnest 0.02 mm); other findings: 0
+grip_test    0 findings at the UMS slot lips; other findings: 0
+
+Second overhang pass (--min-area 0.02): holder, socket test and plate show only the copied UMS detent dimple (sphere
+R1.3 sunk 0.8 into the slot floor): 56.1 deg, 7 facets / 0.14 mm2 per dimple, bridged by the slicer; grip test PASS.
+Default pass: worst overhang 45.0 deg on every part; no horizontal downward faces above the bed.
+The three print connectors (6 mm wide, 0.4 mm high, on the bed) are not thin in plan and raise no finding.
+Sweep: docs/verification/sweep_v52.txt (25 cases) and sweep_v52_fail_classification.txt.

@@ -1,0 +1,49 @@
+# Design brief — ECG electrode holder, UMS V1 front part: reel, clamp rail, bulb tray (v5.2)
+
+**Request:** ECG probe holder · 3D printing advisor, MSF 3D Printing for All · 2026-11-22 · Brief version 5.2
+**Written against:** msf-3dp-design skill v1.4.0 · **Personal data:** none (no uploads; references are UNICAT catalogue pages)
+
+## 1. Item
+- Purpose: keep one ECG electrode set and its 10-lead patient cable together between recordings, off the floor, without strain on leads, plugs or the yoke, hanging on the ECG trolley.
+- Area of use and users: wards, ER, ICU; nurses and clinicians using the Schiller CARDIOVIT AT-1 G2 (UNICAT EEMDECGE4--) with the adult set (EEMDECGA114) or the children set (EEMDECGA115).
+- Criticality (§4): draft for review (§4.2) — new item in patient care; not on the DO NOT PRINT list.
+- Existing designs found (§3.1): none in the MSF UMS V1 repository or the MSF Printables profile that hold a whole set on a tray rim.
+- How it is done today, and what goes wrong (requester): leads tangle; the cable reaches the floor; leads break at the plugs and at the split; electrodes get lost or damaged.
+
+## 2. Concept (requester's answers, 2026-11-22, after v4.1: UMS V1 front part, hooks printed separately; trunk "rolled horizontally" = "Reel with a level axle"; clamps on a thin 4–6 mm wall with a large stopper = "Top edge, clamps stand"; electrodes in a shallow, wide area; walls thick and solid; printed standing, no overhangs)
+- Principle: a UMS V1 front part printed standing. Its back carries the UMS V1 socket, copied from the UMS reference front part and checked against it (sections identical within 0.05 mm in the sliding zone; same contact with the UMS single hook). Between the back plate and the front plate, a reel core (round ends R35, level axle) takes the trunk in loops standing upright (6 loops, ~2.5 m). The front plate's round top edge (5 mm) is the clamp rail: the 4 limb clamps clip on it from above and stand upright between two large stoppers. The 6 bulbs lie in a wide tray in front (182 × 71 mm inside, walls 50 mm; flat floor with 5 drain slots between the bulb lanes).
+- v5.1 (design review 2026-11-22, requester: "Increase the height of the part holding the bulbs so they will not fall, make drainage and remove all the excess parts and geometries which are not important for strength, functionality and printability"): tray walls 30 → 50 mm; tray floor falls 3° to 6 drain slots Ø 6 (+0.2) × 16 mm, all inside corners of the tray rounded; back plate cut to the reel flange (loops + 6 mm) and the UMS socket wall; stoppers end 12 mm below the rail top (were 40); ties ridged. Socket identity, sweep and slicer re-run.
+- v5.2 (requester, 2026-11-23: "On the back plate make the bottom corners chamfered, similar like the top ones. There is material which does not server any purpose. The connectors connecting back plate to the rest should be thin 0.4mm so it can be easily cut out. The bottom of the parts for bulbs cannot be slanted, the printer creates staircase effect which is difficult to clean!" and "on the front plate there is like a stair small, but again difficult to clean"): back plate bottom corners cut at 45° tangent to the reel flange; three print connectors on the bed, 6 mm wide and 0.4 mm high (requester: "the ribs should be 0.4 in vertical not horizontal dimension"), cut out after printing; flat tray floor (3 mm) with 5 drain slots front to back between the bulb lanes; tray inside flush with the front plate (the 0.5 mm step at the rim removed). Lesson: no sloped top surfaces on cleaned items — FDM prints them as staircases.
+- Hanging: any UMS V1 back part (hooks from the UMS repository, printed separately).
+- Test pieces: UMS socket test (34 min) and clamp grip test with rails 4, 5 and 6 mm (1 h 35 min).
+- Three numbers: 190 × 111 × 153 mm (stoppers included) · 233 g PETG, ~9 h 20 min · total load ~0.75 kg on the UMS socket.
+- Rejected concepts:
+  - v1.0 (2026-11-22, design review), "ordered station": six ring seats V1–V6, a keyhole per lead, clamps clipped on the rails' bottom edges, cable saddle, UMS V1 socket. Requester's reason, in his words: "the clamps will fall down, and it is not necessary to put all separately, nobody will arrange it in real life and it will not solve the problem. Further the thing will be attached with one hook to hospital tray and current solution will not be stable and all things will fall." Lessons: staff drop everything in together; nothing may rely on a clamp's own spring to stay on; the holder hangs from ONE hook on a hospital tray and must stay stable there. Never repeat individual seats/rails.
+  - v2 concept B (coil hung on two pegs) — not chosen; concept A chosen.
+  - v3 concepts B and C — not chosen; concept A chosen. A snap-off print tab on the hook — refused by the requester; a separate hanger instead.
+  - v4.1 (2026-11-22, concept review), "cup + cable tray holder, clamps on an arm of the hanger": requester's words: "What you are doing is a deadend. the cables should be rolled horizontally not vertically, the clamps should have like vertical thin 4-6 mm wall to clamp with the significant stopper at the end and the electrodes should fit in the area, shallow and wide so it will be easy to take. Also it HAVE to be compatible with UMS system, so hooks will be printed separately." (v4.0 before it: clamps on thick posts pointing sideways — "The clamps need to hang vertically not horizontally".) Lessons: the holder is a UMS V1 front part (socket copied from the UMS files; hooks are the UMS back parts, printed separately); clamps grip a thin 4–6 mm wall with a large end stopper; electrodes in a shallow, wide area; the trunk rolled horizontally.
+  - v3.0 (2026-11-22, design review), "twin pods + front drum + separate hanger": two 137 mm deep drop-in pods with diamond-perforated 2.4 mm walls, an oval cable drum (R40) across the front, the basket printed standing and sliding onto a hanger printed on its side. Requester's reason, in his words: "All these concepts are just wrong. Wrong thin walls, the probes will be difficult to reach. Not optimized for printing without support...." Lessons: no thin perforated walls; the electrodes must be reachable without reaching down into deep pockets; the shape must be conceived for support-free printing from the start (not 45-degree compromises such as the drum's underside); ask for the requester's own idea before any further concept.
+  - v2.0 (2026-11-22, design review), "basket + front cord-wrap": one slotted basket for the whole set, trunk wound round two full-width grooves on the front, one full-width hook on the tray rim. Requester's reason, in his words: "the probes will mix with clamps and in the end nothing will be solved, further the cable winder corners bend cable too much so it will damage. Also this design does not use the advantage of 3D printing at all." Lessons: bulbs and clamps must stay in separate groups (grouped, not one place per electrode); every bend of the trunk needs a large radius (no groove ends or corners); the design should exploit what 3D printing can do that a bought box cannot. Kept: one hook on the tray rim with the flat back (no objection); about 15 cm free below the rim (confirmed).
+
+## 3. Design assumptions (v5.1)
+- Loads: set ~0.35 kg, trunk ~0.15 kg, holder 0.25 kg → ~0.75 kg on the UMS socket; loaded centre of mass ~35 mm in front of the slot floor. The forward lever presses the bottom of the back plate against the trolley.
+- Fits: UMS V1 socket copied from the UMS reference front part (T18 identity); clamp grip = rail thickness (grip test 4 / 5 / 6 mm). No other fit.
+- Hardware: none. The UMS V1 back part (hook) is printed separately from the UMS repository.
+- Materials: PETG (only filament on the shelf), white / natural / light colour.
+- Environment: room temperature, indoors; wiped with Surfanios, bleach 1:10 or IPA with the set taken out; the cable itself only 50 % IPA or mild detergent (Schiller).
+- Print orientation: standing as in use — vertical walls, the reel core and the stoppers with 45° undersides, print connectors on the bed, 0.4 mm high, joining the two plates (cut out after printing). No slicer supports, no slicer brim.
+- Components: holder; test pieces (UMS socket test, clamp grip test); all three on one plate as an option.
+
+## 7. Defaults relied on (unanswered questions included)
+- Safety block unanswered → not above a patient or cot, out of children's reach, does not carry the ECG machine.
+- Catalogue sizes, not measured: adult clamp 30 × 130 mm, child clamp 20 × 85 mm; bulbs ~Ø25–30 mm; trunk Ø7 mm (slider); a loose coil of the stored trunk fits loops of Ø80–108 mm.
+- Free space below the tray rim on the hanging side: ≥ 155 mm (to be checked on site).
+- 1 first article; kit operator prints; Biomed + IPC approve. No text on the holder (clinical); digits only on the test pieces.
+
+## 8. Flags and approval
+- Advisor-consultation flags (§4.3): disinfection (wiped); critical draft.
+- Approval path: Biomed + IPC.
+
+## 9. Failure consequence and test before use (v5.1)
+- If it fails: the holder slides off or breaks off the UMS hook → the holder with the set and cable (~0.75 kg) falls about 0.9 m; cups may dent, clamps may crack; no injury when not hung above a patient, a cot or a walkway.
+- Test before use: socket test piece on the chosen UMS hook (slides down by hand, clicks at the detent, no rattle); grip test with an adult and a child clamp (choose rail_t); first article hung on the trolley with the full set for 24 h, then 24 h with 1.5 kg added in the tray (≈ 3 × the working load); push the trolley over a doorstep 20 times; lift the holder off the hook and back 20 times; clip each clamp on and off 20 times; wind and unwind the trunk 10 times; cleaning wipe test (drain slots run clear); edges.

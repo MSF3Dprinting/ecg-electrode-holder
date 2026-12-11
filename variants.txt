@@ -1,0 +1,6 @@
+# name | -D overrides | copies
+holder      | part="holder"
+socket_test | part="socket_test"
+grip_test   | part="grip_test"
+plate       | part="all"
+assembly    | part="assembly"

@@ -1,0 +1,24 @@
+[
+  {
+    "file": "/home/claude/ecg_electrode_holder/stl/ecg_electrode_holder_assembly_v5.2.stl",
+    "fail": [],
+    "warn": [],
+    "triangles": 5160,
+    "size": [
+      190.0,
+      111.0,
+      153.0
+    ],
+    "min_z": 0.0,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 514076.72,
+    "bodies": 1,
+    "file_mb": 0.26,
+    "view_only": true,
+    "sections": [],
+    "bridges": [],
+    "worst_overhang_deg": null,
+    "ok": true
+  }
+]

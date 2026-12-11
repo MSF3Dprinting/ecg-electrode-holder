@@ -1,0 +1,12 @@
+=== export 2026-11-23T07:00:26Z  ecg_electrode_holder v5.2
+exporter: OpenSCAD version 2025.07.18  (/home/claude/ecg_electrode_holder/tools/openscad-fast)
+FAIL  holder  ecg_electrode_holder_holder_v5.2.stl  [part="holder"]
+FAIL  socket_test  ecg_electrode_holder_socket_test_v5.2.stl  [part="socket_test"]
+      context views: as for holder (img/ecg_electrode_holder_holder_context.png)
+ok    grip_test  ecg_electrode_holder_grip_test_v5.2.stl  [part="grip_test"]
+      context views: as for holder (img/ecg_electrode_holder_holder_context.png)
+FAIL  plate  ecg_electrode_holder_plate_v5.2.stl  [part="all"]
+      context views: as for holder (img/ecg_electrode_holder_holder_context.png)
+ok    assembly  view only, not for printing: stl/view_only/ecg_electrode_holder_assembly_v5.2.stl  [part="assembly"]
+customizer  ecg_electrode_holder_customizer.scad  header, widgets and geometry checked
+=== done, exit 1  (exporter: /home/claude/ecg_electrode_holder/tools/openscad-fast)

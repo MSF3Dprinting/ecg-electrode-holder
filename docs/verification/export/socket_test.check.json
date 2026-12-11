@@ -1,0 +1,271 @@
+[
+  {
+    "file": "/home/claude/ecg_electrode_holder/stl/ecg_electrode_holder_socket_test_v5.2.stl",
+    "fail": [
+      "section at Z = 10.3: wall 0.42 mm at (17.5, 0.0) is below 1.6 mm",
+      "section at Z = 12.8: wall 0.24 mm at (-14.87, -2.63) is below 1.6 mm",
+      "section at Z = 15.3: wall 0.37 mm at (-13.87, -4.0) is below 1.6 mm",
+      "section at Z = 17.8: wall 0.35 mm at (-13.75, -3.76) is below 1.6 mm",
+      "section at Z = 20.3: wall 0.22 mm at (13.72, -4.0) is below 1.6 mm",
+      "section at Z = 22.8: wall 0.31 mm at (-13.73, -3.78) is below 1.6 mm",
+      "section at Z = 25.3: wall 0.39 mm at (-13.9, -4.0) is below 1.6 mm",
+      "section at Z = 27.8: wall 0.23 mm at (-13.66, -3.84) is below 1.6 mm",
+      "section at Z = 30.3: wall 0.25 mm at (13.68, -3.82) is below 1.6 mm",
+      "section at Z = 32.8: wall 0.31 mm at (-13.71, -3.78) is below 1.6 mm",
+      "section at Z = 35.3: wall 0.37 mm at (13.88, -4.0) is below 1.6 mm",
+      "section at Z = 37.8: wall 0.2 mm at (-13.7, -4.0) is below 1.6 mm",
+      "section at Z = 40.3: wall 0.36 mm at (13.87, -4.0) is below 1.6 mm",
+      "section at Z = 42.8: wall 0.46 mm at (13.83, -3.67) is below 1.6 mm",
+      "section at Z = 45.3: wall 0.36 mm at (-13.76, -3.75) is below 1.6 mm"
+    ],
+    "warn": [],
+    "triangles": 564,
+    "size": [
+      60.0,
+      29.0,
+      48.0
+    ],
+    "min_z": 0.0,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 16603.55,
+    "bodies": 1,
+    "file_mb": 0.03,
+    "bed_contact_area": 1495.0,
+    "footprint_area": 1716.0,
+    "bed_contact_pct": 87.1,
+    "bed_contact_min_width": 25.2,
+    "worst_overhang_deg": 45.0,
+    "worst_overhang_at": [
+      -17.7,
+      -2.3,
+      12.3
+    ],
+    "overhang_facets_over_limit": 0,
+    "overhang_area_over_limit": 0.0,
+    "bridges": [],
+    "sections": [
+      {
+        "z": 0.3,
+        "pieces": 1,
+        "area": 1543.64,
+        "min_wall": 5.11,
+        "min_wall_at": [
+          30.0,
+          3.99
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 2.8,
+        "pieces": 1,
+        "area": 240.0,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          24.23,
+          0.0
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 5.3,
+        "pieces": 1,
+        "area": 240.0,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -27.26,
+          -0.0
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 7.8,
+        "pieces": 1,
+        "area": 240.0,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          10.73,
+          0.0
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 10.3,
+        "pieces": 1,
+        "area": 244.14,
+        "min_wall": 0.42,
+        "min_wall_at": [
+          17.5,
+          0.0
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 12.8,
+        "pieces": 1,
+        "area": 277.11,
+        "min_wall": 0.24,
+        "min_wall_at": [
+          -14.87,
+          -2.63
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 15.3,
+        "pieces": 1,
+        "area": 294.89,
+        "min_wall": 0.37,
+        "min_wall_at": [
+          -13.87,
+          -4.0
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 17.8,
+        "pieces": 1,
+        "area": 296.07,
+        "min_wall": 0.35,
+        "min_wall_at": [
+          -13.75,
+          -3.76
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 20.3,
+        "pieces": 1,
+        "area": 296.07,
+        "min_wall": 0.22,
+        "min_wall_at": [
+          13.72,
+          -4.0
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 22.8,
+        "pieces": 1,
+        "area": 296.07,
+        "min_wall": 0.31,
+        "min_wall_at": [
+          -13.73,
+          -3.78
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 25.3,
+        "pieces": 1,
+        "area": 296.07,
+        "min_wall": 0.39,
+        "min_wall_at": [
+          -13.9,
+          -4.0
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 27.8,
+        "pieces": 1,
+        "area": 296.07,
+        "min_wall": 0.23,
+        "min_wall_at": [
+          -13.66,
+          -3.84
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 30.3,
+        "pieces": 1,
+        "area": 296.07,
+        "min_wall": 0.25,
+        "min_wall_at": [
+          13.68,
+          -3.82
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 32.8,
+        "pieces": 1,
+        "area": 296.07,
+        "min_wall": 0.31,
+        "min_wall_at": [
+          -13.71,
+          -3.78
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 35.3,
+        "pieces": 1,
+        "area": 296.07,
+        "min_wall": 0.37,
+        "min_wall_at": [
+          13.88,
+          -4.0
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 37.8,
+        "pieces": 1,
+        "area": 296.07,
+        "min_wall": 0.2,
+        "min_wall_at": [
+          -13.7,
+          -4.0
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 40.3,
+        "pieces": 1,
+        "area": 296.07,
+        "min_wall": 0.36,
+        "min_wall_at": [
+          13.87,
+          -4.0
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 42.8,
+        "pieces": 1,
+        "area": 323.4,
+        "min_wall": 0.46,
+        "min_wall_at": [
+          13.83,
+          -3.67
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 45.3,
+        "pieces": 1,
+        "area": 400.66,
+        "min_wall": 0.36,
+        "min_wall_at": [
+          -13.76,
+          -3.75
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 47.7,
+        "pieces": 1,
+        "area": 373.6,
+        "min_wall": 3.0,
+        "min_wall_at": [
+          -29.74,
+          0.5
+        ],
+        "wall_ok": true
+      }
+    ],
+    "ok": false
+  }
+]

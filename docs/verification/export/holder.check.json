@@ -1,0 +1,771 @@
+[
+  {
+    "file": "/home/claude/ecg_electrode_holder/stl/ecg_electrode_holder_holder_v5.2.stl",
+    "fail": [
+      "section at Z = 90.3: wall 0.44 mm at (17.5, -51.5) is below 1.6 mm",
+      "section at Z = 92.8: wall 0.36 mm at (14.96, -54.04) is below 1.6 mm",
+      "section at Z = 95.3: wall 0.3 mm at (13.8, -55.5) is below 1.6 mm",
+      "section at Z = 97.8: wall 0.37 mm at (-13.76, -55.24) is below 1.6 mm",
+      "section at Z = 100.3: wall 0.4 mm at (-13.78, -55.22) is below 1.6 mm",
+      "section at Z = 102.8: wall 0.35 mm at (13.86, -55.5) is below 1.6 mm",
+      "section at Z = 105.3: wall 0.31 mm at (13.81, -55.5) is below 1.6 mm",
+      "section at Z = 107.8: wall 0.31 mm at (-13.72, -55.28) is below 1.6 mm",
+      "section at Z = 110.3: wall 0.22 mm at (13.72, -55.5) is below 1.6 mm",
+      "section at Z = 112.8: wall 0.41 mm at (13.79, -55.21) is below 1.6 mm",
+      "section at Z = 115.3: wall 0.25 mm at (13.75, -55.5) is below 1.6 mm",
+      "section at Z = 117.8: wall 0.34 mm at (13.83, -55.5) is below 1.6 mm",
+      "section at Z = 120.3: wall 0.2 mm at (13.64, -55.36) is below 1.6 mm",
+      "section at Z = 122.8: wall 0.35 mm at (-13.75, -55.25) is below 1.6 mm",
+      "section at Z = 125.3: wall 0.39 mm at (13.78, -55.22) is below 1.6 mm"
+    ],
+    "warn": [
+      "section at Z = 2.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 5.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 7.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 10.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 12.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 15.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 17.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 20.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 22.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 25.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 27.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 90.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 92.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 95.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 97.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 100.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 102.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 105.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 107.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 110.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 112.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 115.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 117.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 120.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 122.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 125.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 127.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 130.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 132.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 135.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 137.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 140.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 142.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 145.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 147.8: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 150.3: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece",
+      "section at Z = 152.7: 2 separate pieces \u2014 expected if the part has several legs or walls here, a defect if the zone should be one piece"
+    ],
+    "triangles": 5160,
+    "size": [
+      190.0,
+      111.0,
+      153.0
+    ],
+    "min_z": 0.0,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 514076.72,
+    "bodies": 1,
+    "file_mb": 0.26,
+    "bed_contact_area": 13607.7,
+    "footprint_area": 20735.5,
+    "bed_contact_pct": 65.6,
+    "bed_contact_min_width": 106.2,
+    "worst_overhang_deg": 45.0,
+    "worst_overhang_at": [
+      -40.5,
+      -32.2,
+      25.7
+    ],
+    "overhang_facets_over_limit": 0,
+    "overhang_area_over_limit": 0.0,
+    "bridges": [],
+    "sections": [
+      {
+        "z": 0.3,
+        "pieces": 1,
+        "area": 14022.92,
+        "min_wall": 3.8,
+        "min_wall_at": [
+          -58.25,
+          -47.6
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 2.8,
+        "pieces": 2,
+        "area": 13637.56,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -64.14,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 5.3,
+        "pieces": 2,
+        "area": 3038.66,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          37.19,
+          -51.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 7.8,
+        "pieces": 2,
+        "area": 2856.65,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          -90.07,
+          53.17
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 10.3,
+        "pieces": 2,
+        "area": 2876.65,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          -87.81,
+          49.88
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 12.8,
+        "pieces": 2,
+        "area": 2896.65,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          -87.82,
+          49.89
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 15.3,
+        "pieces": 2,
+        "area": 2916.2,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          -87.82,
+          49.88
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 17.8,
+        "pieces": 2,
+        "area": 2934.0,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          94.65,
+          46.33
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 20.3,
+        "pieces": 2,
+        "area": 3394.71,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          90.07,
+          53.18
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 22.8,
+        "pieces": 2,
+        "area": 3961.11,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          -90.05,
+          53.19
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 25.3,
+        "pieces": 2,
+        "area": 4569.48,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          94.49,
+          46.92
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 27.8,
+        "pieces": 2,
+        "area": 5209.08,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          -87.82,
+          49.88
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 30.3,
+        "pieces": 1,
+        "area": 5729.63,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          -94.5,
+          46.86
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 32.8,
+        "pieces": 1,
+        "area": 5898.4,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          -94.65,
+          46.31
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 35.3,
+        "pieces": 1,
+        "area": 6027.75,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          -94.64,
+          46.35
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 37.8,
+        "pieces": 1,
+        "area": 6132.34,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          90.06,
+          53.18
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 40.3,
+        "pieces": 1,
+        "area": 6218.26,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          -94.64,
+          46.33
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 42.8,
+        "pieces": 1,
+        "area": 6288.9,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          94.49,
+          46.92
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 45.3,
+        "pieces": 1,
+        "area": 6346.39,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          -87.82,
+          49.88
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 47.8,
+        "pieces": 1,
+        "area": 6392.13,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          90.08,
+          53.16
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 50.3,
+        "pieces": 1,
+        "area": 5095.78,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -75.27,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 52.8,
+        "pieces": 1,
+        "area": 5120.57,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          94.17,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 55.3,
+        "pieces": 1,
+        "area": 5134.81,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -74.93,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 57.8,
+        "pieces": 1,
+        "area": 5133.42,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -75.0,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 60.3,
+        "pieces": 1,
+        "area": 5112.38,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -74.23,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 62.8,
+        "pieces": 1,
+        "area": 5080.47,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          73.91,
+          -51.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 65.3,
+        "pieces": 1,
+        "area": 5038.3,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -73.04,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 67.8,
+        "pieces": 1,
+        "area": 4985.1,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -73.62,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 70.3,
+        "pieces": 1,
+        "area": 4919.79,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -70.69,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 72.8,
+        "pieces": 1,
+        "area": 4840.87,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          83.88,
+          -51.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 75.3,
+        "pieces": 1,
+        "area": 4746.06,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -67.3,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 77.8,
+        "pieces": 1,
+        "area": 4631.94,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -64.75,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 80.3,
+        "pieces": 1,
+        "area": 4492.81,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -64.8,
+          -51.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 82.8,
+        "pieces": 1,
+        "area": 4317.77,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -78.74,
+          -51.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 85.3,
+        "pieces": 1,
+        "area": 4079.96,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          -53.55,
+          -47.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 87.8,
+        "pieces": 1,
+        "area": 3616.24,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          44.05,
+          -51.5
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 90.3,
+        "pieces": 2,
+        "area": 1592.07,
+        "min_wall": 0.44,
+        "min_wall_at": [
+          17.5,
+          -51.5
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 92.8,
+        "pieces": 2,
+        "area": 1605.28,
+        "min_wall": 0.36,
+        "min_wall_at": [
+          14.96,
+          -54.04
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 95.3,
+        "pieces": 2,
+        "area": 1600.7,
+        "min_wall": 0.3,
+        "min_wall_at": [
+          13.8,
+          -55.5
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 97.8,
+        "pieces": 2,
+        "area": 1575.92,
+        "min_wall": 0.37,
+        "min_wall_at": [
+          -13.76,
+          -55.24
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 100.3,
+        "pieces": 2,
+        "area": 1548.09,
+        "min_wall": 0.4,
+        "min_wall_at": [
+          -13.78,
+          -55.22
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 102.8,
+        "pieces": 2,
+        "area": 1520.27,
+        "min_wall": 0.35,
+        "min_wall_at": [
+          13.86,
+          -55.5
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 105.3,
+        "pieces": 2,
+        "area": 1492.45,
+        "min_wall": 0.31,
+        "min_wall_at": [
+          13.81,
+          -55.5
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 107.8,
+        "pieces": 2,
+        "area": 1464.62,
+        "min_wall": 0.31,
+        "min_wall_at": [
+          -13.72,
+          -55.28
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 110.3,
+        "pieces": 2,
+        "area": 1436.8,
+        "min_wall": 0.22,
+        "min_wall_at": [
+          13.72,
+          -55.5
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 112.8,
+        "pieces": 2,
+        "area": 1408.97,
+        "min_wall": 0.41,
+        "min_wall_at": [
+          13.79,
+          -55.21
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 115.3,
+        "pieces": 2,
+        "area": 1381.15,
+        "min_wall": 0.25,
+        "min_wall_at": [
+          13.75,
+          -55.5
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 117.8,
+        "pieces": 2,
+        "area": 1417.43,
+        "min_wall": 0.34,
+        "min_wall_at": [
+          13.83,
+          -55.5
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 120.3,
+        "pieces": 2,
+        "area": 1509.6,
+        "min_wall": 0.2,
+        "min_wall_at": [
+          13.64,
+          -55.36
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 122.8,
+        "pieces": 2,
+        "area": 1615.76,
+        "min_wall": 0.35,
+        "min_wall_at": [
+          -13.75,
+          -55.25
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 125.3,
+        "pieces": 2,
+        "area": 1665.2,
+        "min_wall": 0.39,
+        "min_wall_at": [
+          13.78,
+          -55.22
+        ],
+        "wall_ok": false
+      },
+      {
+        "z": 127.8,
+        "pieces": 2,
+        "area": 1071.19,
+        "min_wall": 1.85,
+        "min_wall_at": [
+          82.73,
+          -21.08
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 130.3,
+        "pieces": 2,
+        "area": 405.44,
+        "min_wall": 12.0,
+        "min_wall_at": [
+          -95.0,
+          -14.42
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 132.8,
+        "pieces": 2,
+        "area": 405.44,
+        "min_wall": 12.0,
+        "min_wall_at": [
+          83.0,
+          -14.62
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 135.3,
+        "pieces": 2,
+        "area": 405.44,
+        "min_wall": 12.0,
+        "min_wall_at": [
+          -95.0,
+          -14.59
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 137.8,
+        "pieces": 2,
+        "area": 405.44,
+        "min_wall": 12.0,
+        "min_wall_at": [
+          83.0,
+          -14.42
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 140.3,
+        "pieces": 2,
+        "area": 405.44,
+        "min_wall": 12.0,
+        "min_wall_at": [
+          -83.0,
+          -29.29
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 142.8,
+        "pieces": 2,
+        "area": 405.44,
+        "min_wall": 12.0,
+        "min_wall_at": [
+          95.0,
+          -29.24
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 145.3,
+        "pieces": 2,
+        "area": 405.44,
+        "min_wall": 12.0,
+        "min_wall_at": [
+          95.0,
+          -29.4
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 147.8,
+        "pieces": 2,
+        "area": 405.44,
+        "min_wall": 12.0,
+        "min_wall_at": [
+          83.0,
+          -14.52
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 150.3,
+        "pieces": 2,
+        "area": 404.49,
+        "min_wall": 12.0,
+        "min_wall_at": [
+          95.0,
+          -29.46
+        ],
+        "wall_ok": true
+      },
+      {
+        "z": 152.7,
+        "pieces": 2,
+        "area": 297.83,
+        "min_wall": 11.0,
+        "min_wall_at": [
+          83.5,
+          -16.83
+        ],
+        "wall_ok": true
+      }
+    ],
+    "ok": false
+  }
+]

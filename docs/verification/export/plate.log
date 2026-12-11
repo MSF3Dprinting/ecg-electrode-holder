@@ -1,0 +1,13 @@
+ECHO: "SIZE holder 190 x 111 x 153 mm (wide x deep x high, stoppers included); reel R35, 6 loops of a 7 mm trunk (2.5 m); bulb tray 182 x 71 mm, walls 50 mm, flat floor, 5 drain slots; clamp rail 5 mm, 166 mm between the stoppers"
+ECHO: "HARDWARE none - any UMS V1 back part"
+ECHO: "CHECK expect_bodies=5"
+Geometries in cache: 158
+Geometry cache size in bytes: 764880
+CGAL Polyhedrons in cache: 48
+CGAL cache size in bytes: 0
+Total rendering time: 0:00:00.345
+   Top level object is a 3D object (manifold):
+   Genus:      4
+   Vertices:     4132
+   Facets:       8276
+[openscad_manifold] wrote /home/claude/ecg_electrode_holder/stl/ecg_electrode_holder_plate_v5.2.stl in 0.6 s (Manifold)

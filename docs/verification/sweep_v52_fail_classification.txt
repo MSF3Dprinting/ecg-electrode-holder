@@ -1,0 +1,10 @@
+OTHER core_r=max(45) section at Z = 30.3: wall 0.02 mm at (38.46, -36.0) is below 1.6 mm
+OTHER width=min(160) section at Z = 32.8: wall 0.02 mm at (39.85, -36.01) is below 1.6 mm
+OTHER part=all section at Z = 2.5: wall 0.01 mm at (-89.0, -34.0) is below 1.6 mm
+v5.2 sweep, 25 cases (defaults per chunk, every slider end, ghosts off, every part), all render: 20 distinct FAIL cases; 273 findings are the 45 deg lips of the copied UMS V1 slot (T19 exception, same as the UMS reference); 1 checker artefact(s) on the plate (collinear vertex at the corner of the socket test piece; its section is a clean 60 x 4 mm rectangle); 3 other findings
+The 3 other findings, inspected on their sections:
+- core_r=max(45) at Z 30.3 and width=min(160) at Z 32.8: "wall 0.02 mm" is the pointed tip of the empty space under the reel
+  core's 45 deg underside where it curves round the core's round end - a narrow gap in the section, not a wall; the core is
+  unchanged since v5.0 and prints without support.
+- part=all at Z 2.5: checker artefact - two collinear vertices on the corner of a grip test post after the plate's rotation;
+  the grip test exported alone passes.
